@@ -29,6 +29,8 @@ Fix classes in render.h
     virtual ~Render();
 ```
 
+SigC++ Fixes:
+
 Install signal_system.h in `/usr/include/sigc++-1.2/sigc++` from
 
 http://apt-browse.org/browse/debian/wheezy/main/i386/libsigc++-dev/1.0.4-9.4/file/usr/include/sigc++-1.0/sigc++/signal_system.h 
@@ -37,8 +39,9 @@ and also install `sigcconfig.h` from https://sourceforge.net/projects/sigslot/
 
 and copy to `src`
 
+Basically copy all the source code files from here: https://sourcecodebrowser.com/libsigcplus-pplus-p/1.0.4/basic__signal_8h_source.html
 
- 
+
 ## Build Makefiles:
 
 autoreconf -i
