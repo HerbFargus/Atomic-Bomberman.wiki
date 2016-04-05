@@ -9,7 +9,7 @@ sudo apt-get install mercurial automake libsdl1.2-dev libsdl-image1.2-dev libogg
 
 http://ftp.gnome.org/pub/GNOME/sources/libsigc++/1.0/libsigc++-1.0.3.tar.gz
 
-Copy copied `sigc++config.h` into directory `src`
+Copy sigc++ folder into directory `src`
 
 ### Install SDL_sound
 
@@ -42,4 +42,15 @@ automake --add-missing
 autoreconf -i
 ./configure 
 make install
+```
+
+#### Patches:
+
+Add header `#include <cstdlib>` to `filefinder.cpp` and `soundlist.cpp`
+
+Fix classes in `render.h`
+
+```
+    Render();
+    virtual ~Render();
 ```
