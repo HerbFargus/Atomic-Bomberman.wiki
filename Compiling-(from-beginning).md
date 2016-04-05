@@ -1,7 +1,7 @@
 ### Dependencies:
 
 ```
-sudo apt-get install mercurial automake libsdl1.2-dev libsdl-image1.2-dev libogg-dev libvorbis-dev
+sudo apt-get install mercurial automake libsdl1.2-dev libsdl-image1.2-dev libogg-dev libvorbis-dev libsigc++-1.2-dev
 ```
 
 
