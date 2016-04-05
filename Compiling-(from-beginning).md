@@ -13,6 +13,8 @@ Copy copied `sigc++config.h` into directory `src`
 
 ### Install SDL_sound
 
+from https://www.icculus.org/SDL_sound/
+
 ```
 hg clone -r stable-1.0 http://hg.icculus.org/icculus/SDL_sound/
 cd SDL_sound
