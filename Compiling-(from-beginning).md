@@ -5,13 +5,13 @@ sudo apt-get install mercurial automake libsdl1.2-dev libsdl-image1.2-dev libogg
 ```
 
 
-#### Install libsigc++:
+### Install libsigc++:
 
 http://ftp.gnome.org/pub/GNOME/sources/libsigc++/1.0/libsigc++-1.0.3.tar.gz
 
 Copy copied `sigc++config.h` into directory `src`
 
-#### Install SDL_sound
+### Install SDL_sound
 
 ```
 hg clone -r stable-1.0 http://hg.icculus.org/icculus/SDL_sound/
