@@ -28,3 +28,18 @@ Now there is a libSDL_sound.a and libSDL_sound.la in your lib directory
 and the file SDL_sound.h is in your SDL/ directory! If not - you used the
 wrong flags witch configure! You can leave out make install and copy the
 files into the directories yourself.
+
+### Placating Automake
+
+```
+touch NEWS README AUTHORS ChangeLog
+automake --add-missing
+```
+
+### Building
+
+```
+autoreconf -i
+./configure 
+make install
+```
