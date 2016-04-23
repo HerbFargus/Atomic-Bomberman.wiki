@@ -1,6 +1,6 @@
 ### Clone Git Repository:
 ```
-git clone -b "testing" https://github.com/HerbFargus/Atomic-Bomberman.git
+git clone -b "patches" https://github.com/HerbFargus/Atomic-Bomberman.git
 ```
 ### Dependencies:
 
@@ -11,6 +11,7 @@ sudo apt-get install mercurial automake libsdl1.2-dev libsdl-image1.2-dev libogg
 ### Start Compiling:
 
 ```
+./bootstrap
 ./configure 
 make 
 make install
