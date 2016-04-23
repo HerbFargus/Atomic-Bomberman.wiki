@@ -1,3 +1,19 @@
+### Clone Git Repository:
+```
+git clone -b "testing" https://github.com/HerbFargus/Atomic-Bomberman.git
+```
+
+Start Compiling:
+
+```
+cd Atomic-Bomberman
+touch NEWS README AUTHORS ChangeLog
+automake --add-missing
+autoreconf -i
+./configure 
+make install
+```
+
 ### Dependencies:
 
 ```
