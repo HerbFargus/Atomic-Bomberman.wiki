@@ -24,6 +24,12 @@ Fix in `src/Makefile` with `-lsigc-2.0` but the ends up with undefined reference
 
 FAILED BUILD LOG: http://pastebin.com/WXab5Eey
 
+After a successful build:
+
+Data error Logs:
+
+http://pastebin.com/XpzpLeX5
+
 ### Install SDL_sound
 
 from https://www.icculus.org/SDL_sound/
