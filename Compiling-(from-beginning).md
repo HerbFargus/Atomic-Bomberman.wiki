@@ -22,6 +22,7 @@ Latest wall:
 
 Fix in `src/Makefile` with `-lsigc-2.0` but the ends up with undefined reference errors
 
+FAILED BUILD LOG: http://pastebin.com/WXab5Eey
 
 ### Install SDL_sound
 
