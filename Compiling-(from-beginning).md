@@ -12,7 +12,7 @@ sudo apt-get install mercurial automake libsdl1.2-dev libsdl-image1.2-dev libogg
 
 ```
 ./bootstrap
-./configure 
+./configure --disable-libsigc
 make 
 make install
 ```
