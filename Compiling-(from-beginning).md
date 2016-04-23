@@ -20,6 +20,8 @@ Latest wall:
 
 `/usr/bin/ld: cannot find -lsigc`
 
+Fix in `src/Makefile` with `-lsigc-2.0` but the ends up with undefined reference errors
+
 
 ### Install SDL_sound
 
