@@ -2,24 +2,19 @@
 ```
 git clone -b "testing" https://github.com/HerbFargus/Atomic-Bomberman.git
 ```
-
-Start Compiling:
-
-```
-cd Atomic-Bomberman
-touch NEWS README AUTHORS ChangeLog
-automake --add-missing
-autoreconf -i
-./configure 
-make install
-```
-
 ### Dependencies:
 
 ```
 sudo apt-get install mercurial automake libsdl1.2-dev libsdl-image1.2-dev libogg-dev libvorbis-dev libsigc++-1.2-dev
 ```
 
+### Start Compiling:
+
+```
+./configure 
+make 
+make install
+```
 
 ### Install libsigc++:
 
@@ -44,6 +39,9 @@ Now there is a libSDL_sound.a and libSDL_sound.la in your lib directory
 and the file SDL_sound.h is in your SDL/ directory! If not - you used the
 wrong flags witch configure! You can leave out make install and copy the
 files into the directories yourself.
+
+
+## MANUAL CONFIGS ALREADY DONE IN TESTING BRANCH
 
 ### Placating Automake
 
