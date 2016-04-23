@@ -16,11 +16,10 @@ make
 make install
 ```
 
-### Install libsigc++:
+Latest wall:
 
-http://ftp.gnome.org/pub/GNOME/sources/libsigc++/1.0/libsigc++-1.0.3.tar.gz
+`/usr/bin/ld: cannot find -lsigc`
 
-Copy sigc++ folder into directory `src`
 
 ### Install SDL_sound
 
@@ -68,3 +67,9 @@ Fix classes in `render.h`
     Render();
     virtual ~Render();
 ```
+
+### Install libsigc++:
+
+http://ftp.gnome.org/pub/GNOME/sources/libsigc++/1.0/libsigc++-1.0.3.tar.gz
+
+Copy sigc++ folder into directory `src`
