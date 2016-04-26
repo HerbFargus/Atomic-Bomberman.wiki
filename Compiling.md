@@ -3,7 +3,7 @@
 ## Dependencies
 
 ```
-gcc libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev libsigc++-1.2-dev
+gcc cmake libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev libsigc++-1.2-dev
 ```
 
 ## Compile with Cmake
