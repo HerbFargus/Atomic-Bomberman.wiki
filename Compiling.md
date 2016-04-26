@@ -1,5 +1,10 @@
 # Compiling Atomic Bomberman for Linux
 
+```
+git clone https://github.com/HerbFargus/Atomic-Bomberman.git
+git clone -b "patches" https://github.com/HerbFargus/Atomic-Bomberman.git
+```
+
 ## Dependencies
 
 ```
