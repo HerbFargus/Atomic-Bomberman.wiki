@@ -16,5 +16,9 @@ Find a frame: `ctrl+alt+F`
 
 Export .tga frame: `ctrl+E`
 
+### Ripping Sprites
+
+The most proper way would be to get each frame natively exported as a .tga but it seems that is broken so the next most proper way is to get a raw dump of the framebuffer or use a hex editor. Either way the simplest way for me was to copy the screen to the clipboard and paste in gimp and then save it accordingly. 
+
 
  
