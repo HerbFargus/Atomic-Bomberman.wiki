@@ -103,5 +103,7 @@ see [HERE](http://blog.patdavid.net/2013/04/using-imagemagick-to-create-contact.
 
 Then we create a folder for all the final sprite sheet montages: `mkdir final_sheets`
 
-and then we can copy all the sheets we created to the final_sheets folder with `cp `find . -name "*.png"` <newfolder>`
-
+and then we can copy all the sheets we created to the final_sheets folder with 
+```
+cp `find . -name "*.png"` <newfolder>`
+```
