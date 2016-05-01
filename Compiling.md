@@ -19,7 +19,7 @@ mkdir build && cd build && cmake .. && make
 
 ### Running
 
-place `ab.cfg` in the same directory as `ab` and the data `directory` in the folder below ab
+place `ab.cfg` in the same directory as `ab` and the data `directory` in the same place as well
 
 
 
